@@ -25,9 +25,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`min-h-screen bg-linear-to-br from-gray-900 via-gray-800 to-black text-white overflow-hidden${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <main className="">
+
         {children}
+        </main>
       </body>
     </html>
   );
